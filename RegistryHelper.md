@@ -40,7 +40,7 @@ If you would like you use your own callback, you can
    public class ModBoats
    {
       public static final BoatType IRON_BOAT = new BoatType(new Identifier("mymodid, "iron", ()->ModItems.IRON_BOAT);
-      public static final BoatType CHEST_BOAT = new BoatType(new Identifier("mymodid, "chest", ()->ModItems.CHEST_BOAT);
+      public static final BoatType CHEST_BOAT = new BoatType(new Identifier("mymodid", "chest", ()->ModItems.CHEST_BOAT);
       public static void init()
       {
          RegistryHelper.register("mymodid", BoatTypes.REGISTRY, BoatType.class, ModBoats.class, (registry, boat, id)->{
@@ -57,7 +57,7 @@ If you would like you use your own callback, you can
 These are some real examples of how this is implemented in Biome Makeover.
 
 Potion Stuff:
-```
+```java
 		RegistryHelper.register(BiomeMakeover.MODID, Registry.POTION, Potion.class, BMPotions.class);
 		RegistryHelper.register(BiomeMakeover.MODID, Registry.STATUS_EFFECT, StatusEffect.class, BMPotions.class);
 ```
