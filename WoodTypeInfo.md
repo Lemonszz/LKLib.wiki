@@ -22,6 +22,7 @@ Since we used `.all()`, every type will be generated.
 If we wanted to pick and choose which blocks we wanted, we would use the individual methods such as `slab()`, `stair()` and `pressure_plate()` separately.
 
 `new WoodTypeInfo("mymodid", MyMod.ITEM_GROUP, "ebony", BlockUtil.settings(Material.WOOD, 1.5F)).fence().stair().slab();`
+
 Regardless of which methods you choose, a log, stripped log and plank will be generated.
 
 You must call the `register` method to register the blocks, the `RegistryHelper` does not currently support `DecorationBlockInfo`.
