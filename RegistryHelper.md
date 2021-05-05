@@ -1,11 +1,8 @@
-Registry Utilities can generally be found in `party.lemons.lklib.util.registry`
+RegistryHelper can be found in `party.lemons.lklib.util.registry`
 
-
-### RegistryHelper
 This utility allows you to easily register all fields of a specific type in a class.
 
-**Simple Usage**
-
+## **Simple Usage**
 All objects you wish to register need to be `static` and `final`
 ```java
    public class ModItems
@@ -20,3 +17,5 @@ All objects you wish to register need to be `static` and `final`
    }
 ```
 Call `ModItems.init()` from your ModInitalizer. The call to RegistryHelper does not need to be in the same class as the fields.
+
+
