@@ -1,0 +1,11 @@
+# Table of Contents
+
+## Getting Started
+* [Home](https://github.com/Lemonszz/LKLib/wiki)
+* [How to use within your mod](https://github.com/Lemonszz/LKLib/wiki/How-to-use-within-your-mod)
+
+## Registry Stuff
+* [RegistryHelper](https://github.com/Lemonszz/LKLib/wiki/RegistryHelper)  
+* [WoodTypeInfo](https://github.com/Lemonszz/LKLib/wiki/WoodTypeInfo)  
+* [DecorationBlockInfo](https://github.com/Lemonszz/LKLib/wiki/DecorationBlockInfo)
+* [LKBlockSettings](https://github.com/Lemonszz/LKLib/wiki/LKBlockSettings)
