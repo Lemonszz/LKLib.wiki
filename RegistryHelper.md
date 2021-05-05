@@ -18,6 +18,8 @@ All objects you wish to register need to be `static` and `final`
 ```
 Call `ModItems.init()` from your ModInitalizer. The call to RegistryHelper does not need to be in the same class as the fields.
 
+After `ModItems.init()` has been called, all the fields (in this case `IRON_SPEAR` & `BEAR_TRAP` will have been registered.
+
 ## **Callbacks**
 Callbacks allow you to do something after each object is registered. 
 LKLib comes with one built in callback you may use that automatically registers a `BlockItem` for blocks that implement the `BlockWithItem` interface.
