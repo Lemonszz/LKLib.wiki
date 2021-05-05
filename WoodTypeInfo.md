@@ -25,7 +25,7 @@ If we wanted to pick and choose which blocks we wanted, we would use the individ
 
 Regardless of which methods you choose, a log, stripped log and plank will be generated.
 
-You must call the `register` method to register the blocks, the `RegistryHelper` does not currently support `DecorationBlockInfo`.
+You must call the `register` method to register the blocks, the `RegistryHelper` does not currently support `WoodTypeInfo`.
 
 Your log will automatically be able to be stripped with an axe.
 
