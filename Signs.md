@@ -17,4 +17,5 @@ For the above example, that would be `assets/minecraft/textures/entity/signs/ebo
 If you wish to create a SignType without registering it, you can use `SignHelper.createSignType`
 
 `SignType EBONY_SIGN_TYPE = SignTypeHelper.createSignType("ebony");`
+
 This is not recomended, but it exists if you want it.
