@@ -41,7 +41,7 @@ If you would like you use your own callback, you can
 ```java
    public class ModBoats
    {
-      public static final BoatType IRON_BOAT = new BoatType(new Identifier("mymodid, "iron", ()->ModItems.IRON_BOAT);
+      public static final BoatType IRON_BOAT = new BoatType(new Identifier("mymodid", "iron", ()->ModItems.IRON_BOAT);
       public static final BoatType CHEST_BOAT = new BoatType(new Identifier("mymodid", "chest", ()->ModItems.CHEST_BOAT);
       public static void init()
       {
