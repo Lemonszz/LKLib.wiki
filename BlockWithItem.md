@@ -26,6 +26,16 @@ This will call `makeItem` (which calls `makeItemSettings`) and register the item
 LKLib provides a large variety of convenience implementations of `BlockWithItem`. These are generally children of vanilla blocks with specific behavior.
 
 * `LKBlock` extends `Block`
-* `LKBlock` extends `Block`
-* `LKBlock` extends `Block`
-* `LKBlock` extends `Block`
+* `LKButtonBlock` extends `WoodenButtonBlock`
+* `LKDoorBlock` extends `DoorBlock`
+* `LKFenceBlock` extends `FenceBlock`
+* `LKFenceGateBlock` extends `FenceGateBlock`
+* `LKLeavesBlock` extends `MushroomBlock`
+* `LKMushroomBlock` extends `Block`
+* `LKMushroomPlantBlock` extends `MushroomPlantBlock`
+* `LKPillarBlock` extends `PillarBlock`
+* `LKPressurePlateBlock` extends `PressurePlateBlock`
+* `LKSaplingBlock` extends `SaplingBlock`
+* `LKStairBlock` extends `StairsBlock`
+* `LKTallFlowerBlock` extends `TallFlowerBlock`
+* `LKTrapdoorBlock` extends `TrapdoorBlock`
