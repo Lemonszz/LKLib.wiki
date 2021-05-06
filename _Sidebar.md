@@ -15,4 +15,5 @@
 
 ## Utilities
 * [RandomUtil](https://github.com/Lemonszz/LKLib/wiki/RandomUtil)
-* [MathUtils](https://github.com/Lemonszz/LKLib/wiki/MathUtils)
+* [MathUtils](https://github.com/Lemonszz/LKLib/wiki/MathUtils)  
+* [NBTUtil](https://github.com/Lemonszz/LKLib/wiki/NBTUtil)
