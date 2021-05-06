@@ -23,7 +23,7 @@ Give it as many values as you want and it'll choose a random one and return it.
 
 ```java
 int treeHeight = RandomUtil.choose(5, 10, 15, 20); //Will be either 5, 10, 15 or 20
-HoriontalFacing direction = RandomUtil.choose(HorizontalFacing.value()); //Will return a random entry from the given array
+HoriontalFacing direction = RandomUtil.choose(HorizontalFacing.values()); //Will return a random entry from the given array
 ```
 
 ### `randomBias`  
