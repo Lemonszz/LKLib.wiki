@@ -12,3 +12,6 @@
 * [LKBlockSettings](https://github.com/Lemonszz/LKLib/wiki/LKBlockSettings)
 * [Boats](https://github.com/Lemonszz/LKLib/wiki/Boats)
 * [Signs](https://github.com/Lemonszz/LKLib/wiki/Signs)
+
+## Utilities
+* [RandomUtil](https://github.com/Lemonszz/LKLib/wiki/RandomUtil)
