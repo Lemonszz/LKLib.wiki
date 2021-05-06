@@ -6,6 +6,7 @@
 
 ## Registry Stuff
 * [RegistryHelper](https://github.com/Lemonszz/LKLib/wiki/RegistryHelper)  
+* [BlockWithItem](https://github.com/Lemonszz/LKLib/wiki/BlockWithItem)
 * [WoodTypeInfo](https://github.com/Lemonszz/LKLib/wiki/WoodTypeInfo)  
 * [DecorationBlockInfo](https://github.com/Lemonszz/LKLib/wiki/DecorationBlockInfo)
 * [LKBlockSettings](https://github.com/Lemonszz/LKLib/wiki/LKBlockSettings)
