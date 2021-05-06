@@ -14,6 +14,7 @@
 * [Signs](https://github.com/Lemonszz/LKLib/wiki/Signs)
 
 ## Utilities
+* [GeneralUtil](https://github.com/Lemonszz/LKLib/wiki/GeneralUtil)
 * [RandomUtil](https://github.com/Lemonszz/LKLib/wiki/RandomUtil)
 * [MathUtils](https://github.com/Lemonszz/LKLib/wiki/MathUtils)  
 * [NBTUtil](https://github.com/Lemonszz/LKLib/wiki/NBTUtil)
