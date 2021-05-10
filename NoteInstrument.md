@@ -22,19 +22,18 @@ This method will add the noteblock particle.
 The default implementation is identical to vanilla.
 
 
-### Implementations  
+## Implementations  
 
-## `BlockNoteInstrument`  
+### `BlockNoteInstrument`  
 This will accept a single block. This is the most generic of the implementations.
 
-## `BlockStateNoteInstrument`  
+### `BlockStateNoteInstrument`  
 This will accept a single blockstate. If you wish to have a specific BlockState trigger your instrument, this is for you.  
 
-## `TagNoteInstrument`  
+### `TagNoteInstrument`  
 This will accept a `Tag<Block>`. Any block that matches the tag will trigger the instrument. If you wish to have a group of blocks trigger your instrument, this is probably the one for you.  
 
-## `PredicateNoteInstrument`  
+### `PredicateNoteInstrument`  
 This accepts a `Predicate<BlockState>` to determine if the instrument matches. This is useful if you have complex logic related to the BlockState. 
 
-***
-Creating your own implementation is easy, simple extend `NoteInstrument`
+**Creating your own implementation is easy, simple extend `NoteInstrument`**
