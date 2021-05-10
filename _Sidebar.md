@@ -19,3 +19,6 @@
 * [MathUtils](https://github.com/Lemonszz/LKLib/wiki/MathUtils)  
 * [NBTUtil](https://github.com/Lemonszz/LKLib/wiki/NBTUtil)
 * [NetworkUtil](https://github.com/Lemonszz/LKLib/wiki/NetworkUtil)
+
+## Misc (stuff i cant think of a good category name for)
+* [NoteInstrument](https://github.com/Lemonszz/LKLib/wiki/NoteInstrument)
