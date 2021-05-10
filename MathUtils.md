@@ -15,14 +15,14 @@ int grassColour = MathUtils.colourBoost(oldGrassColor, 0, 20, 0); //Will move ol
 int waterColour = MathUtils.colourBoost(oldWaterColor, -5, 10, 10); //Will move oldWaterColor to be more green and blue, with less red
 ```
 
-### changeAngle
+### `changeAngle`
 Will move an angle (in degrees) towards another angle, with a max step.
 
 ```java
 float angle = MathUtils.changeAngle(angle, 180, 5); //Will move angle towards 180, with a max change of 5
 ```
 
-### uuidFromString
+### `uuidFromString`
 Creates a uuid from a given string, the string can be anything. The output will be the same if given the same string.
 
 ```java
