@@ -37,3 +37,24 @@ This will accept a `Tag<Block>`. Any block that matches the tag will trigger the
 This accepts a `Predicate<BlockState>` to determine if the instrument matches. This is useful if you have complex logic related to the BlockState. 
 
 **Creating your own implementation is easy, simple extend `NoteInstrument`**
+
+## Usage  
+
+Creating the `NoteInstrument` instance is enough to register your instrument. I would recommend creating the `NoteInstrument` instance after blocks have been initialized.
+
+It's not necessary to keep the reference to your `NoteInstrument`. It will be stored in `NoteInstrument.INSTRUMENTS` if you need to access it later.  
+`NoteInstrument.INSTRUMENTS` is a modifiable list if you wish to remove your instruments from it or add to it later on, though be careful of other mod's instruments.
+
+```java
+public class MyMod implements ModInitializer
+{
+        public static NoteInstrument RANDOM_SCREAMING_NOTE;        
+
+	@Override
+	public void onInitialize()
+	{
+             ModBlocks.init();
+             RANDOM_SCREAMING_NOTE = new BlockNoteInstument(ModBlocks.SCREAMING_SKULL, ModSounds.NOTE_SCREAMING);
+        }
+}
+```
