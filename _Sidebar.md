@@ -11,7 +11,11 @@
 * [DecorationBlockInfo](https://github.com/Lemonszz/LKLib/wiki/DecorationBlockInfo)
 * [LKBlockSettings](https://github.com/Lemonszz/LKLib/wiki/LKBlockSettings)
 * [Boats](https://github.com/Lemonszz/LKLib/wiki/Boats)
-* [Signs](https://github.com/Lemonszz/LKLib/wiki/Signs)
+* [Signs](https://github.com/Lemonszz/LKLib/wiki/Signs)  
+
+## Extensions 
+* [LKEnchantment](https://github.com/Lemonszz/LKLib/wiki/GeneralUtil)
+* [NoteInstrument](https://github.com/Lemonszz/LKLib/wiki/NoteInstrument)  
 
 ## Utilities
 * [GeneralUtil](https://github.com/Lemonszz/LKLib/wiki/GeneralUtil)
@@ -19,6 +23,3 @@
 * [MathUtils](https://github.com/Lemonszz/LKLib/wiki/MathUtils)  
 * [NBTUtil](https://github.com/Lemonszz/LKLib/wiki/NBTUtil)
 * [NetworkUtil](https://github.com/Lemonszz/LKLib/wiki/NetworkUtil)
-
-## Misc (stuff i cant think of a good category name for)
-* [NoteInstrument](https://github.com/Lemonszz/LKLib/wiki/NoteInstrument)
